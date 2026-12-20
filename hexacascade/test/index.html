@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hexa Cascade · Join the Android test</title>
+  <meta name="description" content="Play Hexa Cascade on Android before launch. Join the testers group, then get the game on Google Play.">
+  <meta name="theme-color" content="#e2f1e7">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="Hexa Cascade · Android playtest">
+  <meta property="og:description" content="Stack ten tiles, clear the board and collect postcards. Try the free Android puzzle game in two steps.">
+  <meta property="og:image" content="https://stegangeorgiev.github.io/hexacascade/test/preview.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Hexa Cascade puzzle tiles and travel postcards">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://stegangeorgiev.github.io/hexacascade/test/">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="../icon.png" alt="" width="68" height="68">
+      <div>
+        <p class="brand">Hexa Cascade</p>
+        <h1><span lang="en">Android playtest</span><span lang="bg">Тест за Android</span></h1>
+      </div>
+    </header>
+    <nav hidden aria-label="Language / Език">
+      <a lang="en" href="#en" aria-current="true">English</a>
+      <a lang="bg" href="#bg">Български</a>
+    </nav>
+    <p class="intro" lang="en">For both steps, use the <strong>same Google account</strong> you use in the Play Store on your phone.</p>
+    <p class="intro" lang="bg">И за двете стъпки използвай <strong>същия профил в Google</strong>, с който влизаш в Google Play на телефона си.</p>
+    <ol>
+      <li>
+        <h2 lang="en">Join the group</h2>
+        <h2 lang="bg">Влез в групата</h2>
+        <p lang="en">Tap <strong>Join group</strong>, confirm and return here. You can choose <strong>No email</strong>.</p>
+        <p lang="bg">Натисни <strong>Присъединяване към групата</strong>, потвърди и се върни тук. Можеш да избереш „Без имейли“.</p>
+        <a class="action" href="https://groups.google.com/g/hexa-cascade-android-testers/about" target="_blank" rel="noopener noreferrer">
+          <span lang="en">Open Google Groups</span><span lang="bg">Отвори Google Групи</span>
+        </a>
+      </li>
+      <li>
+        <h2 lang="en">Get the game</h2>
+        <h2 lang="bg">Изтегли играта</h2>
+        <p lang="en">Select <strong>Become a tester</strong> on Google Play. Follow the download link and tap <strong>Install</strong>.</p>
+        <p lang="bg">В Google Play избери <strong>Стани тестер</strong>. Отвори връзката за изтегляне и натисни <strong>Инсталиране</strong>.</p>
+        <a class="action play" href="https://play.google.com/apps/testing/com.stefangeorgiev.hexacascade" target="_blank" rel="noopener noreferrer">
+          <span lang="en">Join on Google Play</span><span lang="bg">Включи се в Google Play</span>
+        </a>
+      </li>
+    </ol>
+    <details>
+      <summary><span lang="en">Seeing “App not available”?</span><span lang="bg">Играта не е достъпна?</span></summary>
+      <p lang="en">Open this page in Chrome on your Android phone. Check that you’ve joined the group and selected the same account in Google Groups and the Play Store. If you just joined, give Google a few minutes and retry step 2.</p>
+      <p lang="bg">Отвори тази страница в Chrome на телефона си с Android. Провери дали си в групата и дали използваш един и същ профил в Google Групи, браузъра и Google Play. Изчакай няколко минути и опитай отново стъпка 2.</p>
+    </details>
+    <footer>
+      <p lang="en">Please stay in the group and the test for at least 14 days. Try a few levels and leave private feedback on Google Play.</p>
+      <p lang="bg">Остани в групата и в теста поне 14 дни. Опитай няколко нива и изпрати отзив до разработчика през Google Play.</p>
+      <p lang="en">Please have an adult sign up. The group owner can see your email. Other testers can’t see the member list.</p>
+      <p lang="bg">Нека възрастен направи регистрацията. Собственикът на групата вижда имейла ти. Другите тестери не виждат списъка с участниците.</p>
+      <div lang="en"><a href="../">Support</a> · <a href="../privacy/android/">Privacy</a> · <a href="../terms/android/">Test terms</a></div>
+      <div lang="bg"><a href="../">Помощ</a> · <a href="../privacy/android/">Поверителност</a> · <a href="../terms/android/">Условия</a></div>
+    </footer>
+  </main>
+  <script>
+    function selectLanguage() {
+      const language = location.hash === '#bg' || (location.hash !== '#en' && /^bg\b/i.test(navigator.language)) ? 'bg' : 'en';
+      document.documentElement.lang = language;
+      document.title = language === 'bg' ? 'Hexa Cascade · Тест за Android' : 'Hexa Cascade · Join the Android test';
+      for (const link of document.querySelectorAll('nav a')) {
+        link.setAttribute('aria-current', String(link.lang === language));
+      }
+    }
+    document.querySelector('nav').hidden = false;
+    selectLanguage();
+    window.addEventListener('hashchange', selectLanguage);
+  </script>
+</body>
+</html>
